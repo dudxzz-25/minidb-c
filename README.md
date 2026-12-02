@@ -1,3 +1,38 @@
+# MiniDB C — Binary Record Storage
+
+[![CI](https://github.com/dudxzz-25/minidb-c/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/minidb-c/actions/workflows/ci.yml)
+
+A lightweight command-line record store written in C using fixed-size binary records.
+
+**Business use case:** Demonstrates low-level file persistence and data management fundamentals.
+
+## What is implemented
+
+Initialize storage, insert and retrieve records, list active records and logically delete records; shell-based smoke tests.
+
+**Stack:** C17, GCC, Make, Bash.
+
+## Run locally
+
+From the repository root:
+
+```bash
+make
+./minidb init
+./minidb insert 1 "Demo User" demo@example.com
+./minidb get 1
+bash tests/test.sh
+```
+
+
+**Scope and limitations:** Initialization resets the database. Educational local storage, not a production database; no encryption, concurrency or transactions.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # MiniDB C
 
 <p align="center">
