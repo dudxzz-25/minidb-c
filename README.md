@@ -91,3 +91,7 @@ O formato binário é propositalmente simples e não implementa índices, transa
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança, qualidade e limitações operacionais
+
+IDs são inteiros positivos de 32 bits; entradas inválidas ou acima dos limites de nome/e-mail são rejeitadas. O arquivo binário não oferece criptografia, bloqueio concorrente, recuperação transacional ou portabilidade entre arquiteturas. Use dados fictícios e mantenha backups; init reinicializa o arquivo.
